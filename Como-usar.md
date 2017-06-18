@@ -1,6 +1,19 @@
 ## Como instanciar o framework
 
-Aqui, cabe exemplificar, mostrando uma instanciação sendo realizada, gerando uma aplicação concreta a partir do uso do framework. As simple as possible
+Este teste assume que o RabbitMQ está instalado e rodando na máquina local na porta 5672
+
+1. Abra três terminais de comando e roda um cliente em cada um deles
+
+    * **clientConsumerSimple** vai receber as mensagens do **clientProducer** por uma comunicação simples
+
+    * **clientConsumerPubSub** vai receber as mensagens do **clientProducer** por comunicações do tipo publish e subscribe
+
+    * **clientProducer** vai mandar mensagens para os consumidores
+
+
+2. Crie a fila de comunicação ao rodar o **clientConsumer** que você deseja
+
+3. Com isso insira as mensagens executando o **clientProducer** e a fila de comunicação com o mesmo nome da criada no passo anterior, para que o consumer possa receber a mensagem
 
 ***
 #### Licença do framework
