@@ -1,1 +1,3 @@
-Welcome to the Pigeon wiki!
+# Bem vindo a wiki do framework Pigeon
+
+É um framework desenvolvido em python que foi feito para intermediar a utilização de serviços do RabbitMQ de maneira rápida e fácil, serviços esses de comunicação entre componentes/serviços por meio de diferentes tipos de contexto de troca de mensagens, podendo ser simples, através de publish e subscribe entre outros, o framework encapsula a complexidade da comunicação para que o cliente possa utiliza-la sem se preocupar com sua implementação ou como ela funciona.
