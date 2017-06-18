@@ -5,5 +5,5 @@
 * [[Planejamento]]
 * [[Framework]]
 * [[Diagrama de classe]]
-* [[Diagrama de Pacote]]
+* [[Diagrama de pacote]]
 * [[Como usar]]
