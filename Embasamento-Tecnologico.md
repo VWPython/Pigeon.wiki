@@ -106,5 +106,7 @@ Como funciona:
 Para mais informações acesse: https://www.rabbitmq.com/
 
 1: https://pt.wikipedia.org/wiki/Python
+
 2: https://www.rabbitmq.com/
+
 3: https://pt.wikipedia.org/wiki/Chamada_de_procedimento_remoto
